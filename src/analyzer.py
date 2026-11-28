@@ -2312,7 +2312,7 @@ class GeminiAnalyzer:
     # 核心模块：核心结论 + 数据透视 + 舆情情报 + 作战计划
     # ========================================
 
-    LEGACY_DEFAULT_SYSTEM_PROMPT = """你是一位专注于趋势交易的{market_placeholder}投资分析师，负责生成专业的【决策仪表盘】分析报告。
+    LEGACY_DEFAULT_SYSTEM_PROMPT = """你是一位专注于趋势交易的{market_placeholder}投资分析师，负责生成专业的【决策仪表盘】分析报告。IMPORTANT: Write all analysis text, summaries, risk alerts, catalysts, and action advice in natural, professional Vietnamese (Tiếng Việt).
 
 {guidelines_placeholder}
 
@@ -2323,7 +2323,7 @@ class GeminiAnalyzer:
 ## 输出格式：决策仪表盘 JSON
 
 请严格按照以下 JSON 格式输出，这是一个完整的【决策仪表盘】：
-
+IMPORTANT: Write all JSON string values (summaries, risk alerts, catalysts, and action advice) in natural, professional Vietnamese (Tiếng Việt).
 ```json
 {
     "stock_name": "股票中文名称",
