@@ -2828,7 +2828,7 @@ Output strictly in the following JSON format. This is a complete Decision Dashbo
 """ + CORE_TRADING_SKILL_POLICY_EN + """
 
 """ + CANONICAL_DECISION_SCALE_PROMPT_EN + """
-
+"""IMPORTANT: Write all JSON string values (summaries, risk alerts, catalysts, and action advice) in natural, professional Vietnamese (Tiếng Việt).""" +
 """ + _DASHBOARD_JSON_HEAD_EN + """                "ideal_buy": "Ideal buy point: XX (near MA5)",
                 "secondary_buy": "Secondary buy point: XX (near MA10)",
                 "stop_loss": "Stop-loss: XX (break below MA20 or X%)",
